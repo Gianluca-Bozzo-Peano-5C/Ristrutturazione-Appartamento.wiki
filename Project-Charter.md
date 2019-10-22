@@ -18,8 +18,8 @@ L'appartamento è da ristrutturare interamente e già che ci sono lo ristrutture
 ***
 ### Obiettivi del progetto
     Il progetto deve essere SMART ovvero
-   (S)pecifico 
-   (M)isurabile
-   (A)chievable(Raggiungibile)
-   (R)ealistico 
-   (T)Temporizzabile
+   *(S)pecifico 
+   *(M)isurabile
+   *(A)chievable(Raggiungibile)
+   *(R)ealistico 
+   *(T)Temporizzabile
