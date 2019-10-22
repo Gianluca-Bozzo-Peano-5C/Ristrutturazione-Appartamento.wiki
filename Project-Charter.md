@@ -1,3 +1,5 @@
-Breve descrizione dell'idea
+### Breve descrizione dell'idea
+***
+
 Ho ricevuto in eredità un appartamento da un mio parente, e penso che adesso sia proprio l'ora di andare a vivere da solo, dato che ho anche raggiunto una certa stabilità economica.
 L'appartamento è da ristrutturare interamente e già che ci sono lo ristrutturerò secondo i miei gusti in modo da adattarsi alle mie esigenze. È un appartamento molto grande su due piani, dotato anche di una tavernetta sotterranea. Al piano terra vorrei un grande salone con una grande vetrata e una cucina di modesta grandezza. Al piano superiore mi piacerebbe avere una mia camera da letto e almeno due camere per gli ospiti, mentre in tavernetta una sala giochi.
