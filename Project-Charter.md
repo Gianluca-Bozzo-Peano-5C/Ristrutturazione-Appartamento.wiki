@@ -13,3 +13,13 @@ L'appartamento è da ristrutturare interamente e già che ci sono lo ristrutture
   disponevo di un solo armadio 
 * Salone moderno e luminoso
 * Sala LAN per divertirmi con gli amici.
+
+
+***
+### Obiettivi del progetto
+    Il progetto deve essere SMART ovvero
+   (S)pecifico 
+   (M)isurabile
+   (A)chievable(Raggiungibile)
+   (R)ealistico 
+   (T)Temporizzabile
