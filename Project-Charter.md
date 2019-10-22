@@ -1,4 +1,4 @@
-### Breve descrizione dell'idea
+###### Breve descrizione dell'idea
 ***
 
 Ho ricevuto in eredità un appartamento da un mio parente, e penso che adesso sia proprio l'ora di andare a vivere da solo, dato che ho anche raggiunto una certa stabilità economica.
