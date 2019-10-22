@@ -1,0 +1,3 @@
+Welcome to the Ristrutturazione-Appartamento wiki!
+Ho ricevuto in eredità da un mio parente lontano un appartamento in mezzo al bosco, un appartamento grande, dotato di un giardino,  ma in pessime condizioni. Sono obbligato a ristrutturarlo. Applico le mie conoscenze di gestione e progetto che ho acquisito a scuola nella ristrutturazione e pianificazione del lavoro per questo mio nuovo appartamento.
+Per prima cosa inizio dallo scrivere il Project Charter. 
