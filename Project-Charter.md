@@ -60,7 +60,6 @@ Il mio appartamento deve avere :
 
 ***
 # Piano Logico temporale
-![](https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/master/ssd.PNG)
 
 ***
 # Costi 
