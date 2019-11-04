@@ -47,4 +47,3 @@ Il mio appartamento deve avere :
 ***
 # WBS 
 
-
