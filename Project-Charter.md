@@ -47,3 +47,22 @@ Il mio appartamento deve avere :
 ***
 # WBS 
 
+
+
+***
+
+# Analisi Rischi
+* Ci potrebbero essere degli imprevisti durante i lavori (Agenti atmosferici, danni , complicazioni ) che 
+  possono allungare i tempi e far aumentare i costi
+* Comune non genera permessi nel tempo previsto
+*azienda non riesce a procurarsi i materiali in tempo
+
+
+***
+# Piano Logico temporale
+
+
+
+
+***
+# Costi 
