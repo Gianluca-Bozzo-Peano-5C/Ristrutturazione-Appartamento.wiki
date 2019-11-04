@@ -60,6 +60,7 @@ https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/ma
 ***
 # Piano Logico temporale
 
+
 ***
 # Costi 
 * Costo dell'azienda di ristrutturazione
