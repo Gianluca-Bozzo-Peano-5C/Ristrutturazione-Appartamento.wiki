@@ -46,8 +46,7 @@ Il mio appartamento deve avere :
 
 ***
 # WBS 
-![](https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/master/Cattura.PNG)
-
+https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/master/WBS.PNG
 
 ***
 
