@@ -62,6 +62,18 @@ https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/ma
 ![](https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/master/Time%20line.PNG)
 
 ***
+Mile stone della time line
+Si identificano le seguenti MILE STONE:
+
+Proposte dell'architetto
+Scelta del progetto da realizzare
+Rilascio permessi
+Inizio lavori
+Demolizione
+tubature
+Impianto elettrico
+
+***
 # Costi 
 * Costo dell'azienda di ristrutturazione
 * Costo architetto 
