@@ -64,3 +64,10 @@ Il mio appartamento deve avere :
 
 ***
 # Costi 
+* Costo dell'azienda di ristrutturazione
+* Costo architetto 
+* Costo materiali 
+* Costo dei permessi
+* Costo dell'arredamento 
+* Eventuali imprevisti 
+* Eventuali modifiche da apportare al progetto
