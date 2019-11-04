@@ -17,9 +17,20 @@ L'appartamento è da ristrutturare interamente e già che ci sono lo ristrutture
 
 ***
 ### Obiettivi del progetto
-    Il progetto deve essere SMART ovvero
-   *(S)pecifico 
-   *(M)isurabile
-   *(A)chievable(Raggiungibile)
-   *(R)ealistico 
-   *(T)Temporizzabile
+    Il progetto che sto realizzando deve essere SMART ovvero
+* Specifico
+* Misurabile
+* Achievable(Raggiungibile)
+* Realistico
+* Temporizzabile
+
+Il mio appartamento deve avere : 
+* 3 camere da letto al primo piano 
+* 1 salone con almeno 3 divani e TV 70 pollici
+* 1 cucina con piano cottura in ceramica 
+* 3 bagni, uno al piano terra e due al primo. Nei due bagni al primo piano ci deve essere abbastanza spazio 
+  per una vasca idromassaggio
+* 1 stanza dedicata alla sala LAN in tavernetta
+* antifurto e telecamere infrarossi 
+* Il progetto deve essere realizzato in 8 mesi 
+
