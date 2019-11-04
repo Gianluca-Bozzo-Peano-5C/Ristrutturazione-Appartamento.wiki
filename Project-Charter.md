@@ -34,3 +34,6 @@ Il mio appartamento deve avere :
 * antifurto e telecamere infrarossi 
 * Il progetto deve essere realizzato in 8 mesi 
 
+***
+
+
