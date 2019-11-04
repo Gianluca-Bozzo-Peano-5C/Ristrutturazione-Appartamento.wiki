@@ -59,7 +59,7 @@ https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/ma
 
 ***
 # Piano Logico temporale
-
+![](https://github.com/Gianluca-Bozzo-Peano-5C/Ristrutturazione-Appartamento/blob/master/Time%20line.PNG)
 
 ***
 # Costi 
