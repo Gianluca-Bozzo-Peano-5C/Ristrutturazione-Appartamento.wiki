@@ -35,5 +35,16 @@ Il mio appartamento deve avere :
 * Il progetto deve essere realizzato in 8 mesi 
 
 ***
+# Stakeholders
+* Committente : io padrone di casa
+* Project Manager : io
+* Finanzieri : Banca
+* Permessi : Comune
+* Architetto : Studio X 
+* Azienda Edile : Ristrutturazione X
+
+
+***
+# WBS 
 
 
