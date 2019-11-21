@@ -33,6 +33,7 @@ Il mio appartamento deve avere :
 * 1 stanza dedicata alla sala LAN in tavernetta
 * antifurto e telecamere infrarossi 
 * Il progetto deve essere realizzato in 8 mesi 
+* Il mio budget iniziale è di 15.000 eruo, ma potrebbe variare a seconda degli imprevisti che si possono incontrare.
 
 ***
 # Stakeholders
@@ -81,3 +82,5 @@ Impianto elettrico
 * Costo dell'arredamento 
 * Eventuali imprevisti 
 * Eventuali modifiche da apportare al progetto
+
+
