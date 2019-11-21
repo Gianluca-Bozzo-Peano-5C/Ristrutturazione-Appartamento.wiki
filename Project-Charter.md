@@ -90,5 +90,10 @@ Impianto elettrico
     * Rilascio permessi 
     * Inizio lavori
     * Completamento Demolizione
-    * Completamento rinnovo dell'arredamento
+    * Completamento tubature
+    * Rilascio dei finanziamenti
+    * Completamento impianto elettrico 
+    * Completamento ristrutturazione
+    * Completamento bagni
+    * Completamento Tavernetta 
     * Ultimo sguardo all'appartamento 
