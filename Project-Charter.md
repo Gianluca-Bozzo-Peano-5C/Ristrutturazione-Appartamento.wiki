@@ -83,7 +83,7 @@ Impianto elettrico
 * Eventuali imprevisti 
 * Eventuali modifiche da apportare al progetto
 
-### Procedure di verifica dell'avanzamento dei lavori
+ # Procedure di verifica dell'avanzamento dei lavori
     MILE STONE:
     * Proposte dell'architetto
     * Scelta del progetto da realizzare
