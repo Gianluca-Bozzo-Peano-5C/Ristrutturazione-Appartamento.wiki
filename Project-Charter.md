@@ -83,4 +83,12 @@ Impianto elettrico
 * Eventuali imprevisti 
 * Eventuali modifiche da apportare al progetto
 
-
+### Procedure di verifica dell'avanzamento dei lavori
+    MILE STONE:
+    * Proposte dell'architetto
+    * Scelta del progetto da realizzare
+    * Rilascio permessi 
+    * Inizio lavori
+    * Completamento Demolizione
+    * Completamento rinnovo dell'arredamento
+    * Ultimo sguardo all'appartamento 
